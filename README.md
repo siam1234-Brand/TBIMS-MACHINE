@@ -1,4 +1,12 @@
+<div align="center">
+
 # Predicting Emergence from Post-Traumatic Amnesia Within Inpatient Rehabilitation
+
+How much is recovery, and how much is discharge timing? Survival analysis on 17,895 rehabilitation stays
+
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img alt="Colab" src="https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white"> <img alt="CSDE" src="https://img.shields.io/badge/IEEE_CSDE-2026-1B2A49?style=flat-square"> <img alt="Award" src="https://img.shields.io/badge/Outstanding_Paper-Award-B8860B?style=flat-square"> <img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-2EA44F?style=flat-square">
+
+</div>
 
 Code and aggregate results for the paper *"Predicting Emergence from
 Post-Traumatic Amnesia Within Inpatient Rehabilitation: How Much Is Recovery and
@@ -9,15 +17,17 @@ Bristi, Abdullah Al Shaihid Mahem, Sharfuddin Mahmood
 Department of Computer Science and Engineering, American International
 University-Bangladesh (AIUB), Dhaka, Bangladesh
 
+**Recognition:** Outstanding Paper Award, IEEE CSDE 2026.
+
 ---
 
-## ⚠️ Data is not included, and must not be added
+## Data is not included, and must not be added
 
 This repository contains **no participant-level data**. The TBI Model Systems
 (TBIMS) National Database is governed by a Data Use Agreement that prohibits
 redistribution. `Form1.csv`, any derived participant-level file, and
 `analysis_sample.csv` must never be committed here. A `.gitignore` is included
-as a safety net — please do not remove those rules.
+as a safety net. Please do not remove those rules.
 
 **Repository:** <https://github.com/siam1234-Brand/TBIMS-MACHINE>
 
@@ -92,8 +102,6 @@ The slowest steps are cell 9 (random survival forest) and cells 16 and 20
 | GCS complete case (n = 10,109) | C = 0.846, GCS still 6th |
 | Subdistribution vs cause-specific | 0.818 vs 0.824 (no improvement) |
 | Landmark: still in PTA at admission (n = 12,280) | C = 0.793 [0.786, 0.800]; stay score 0.751 |
-
----
 
 ---
 
